@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 48" role="img" aria-labelledby="glyph-title">
+  <title id="glyph-title">声音档案 · 波形、麦克风、耳机、叠片、裁切、文件夹、扬声器、唱片</title>
+  <defs>
+    <symbol id="wave" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 21v6m6-13v20m24-18v16m6-11v6" opacity=".46"/>
+        <path d="M18 7v34m6-25v16m6-22v28"/>
+      </g>
+    </symbol>
+    <symbol id="microphone" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 35v7m-7 0h14M10 21a14 14 0 0 0 28 0" opacity=".5"/>
+        <rect x="17" y="5" width="14" height="23" rx="7"/>
+      </g>
+    </symbol>
+    <symbol id="headphones" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 30v-6a17 17 0 0 1 34 0v6" opacity=".5"/>
+        <path d="M7 31a7 7 0 0 1 7-7h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-1a7 7 0 0 1-7-7Zm34 0a7 7 0 0 0-7-7h-1a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h1a7 7 0 0 0 7-7Z"/>
+      </g>
+    </symbol>
+    <symbol id="layers" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 31.5 22 40q2 1 4 0l16-8.5" opacity=".3"/>
+        <path d="M6 24 22 32.5q2 1 4 0L42 24" opacity=".6"/>
+        <path d="m6.5 15 15.5-8q2-1 4 0l15.5 8q2 1 0 2L26 25q-2 1-4 0L6.5 17q-2-1 0-2Z"/>
+      </g>
+    </symbol>
+    <symbol id="trim" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 12h30M9 36h30" opacity=".42"/>
+        <path d="M5 7h4v34H5M43 7h-4v34h4M15 22v4m6-9v14m6-11v8m6-9v10"/>
+      </g>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 24V13a4 4 0 0 1 4-4h8c4 0 4 5 8 5h14a4 4 0 0 1 4 4v6" opacity=".5"/>
+        <path d="M5 19.5h38V35a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/>
+      </g>
+    </symbol>
+    <symbol id="speaker" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 20q0-3 3-3h5l9-8q2-1.8 2 1v28q0 2.8-2 1l-9-8H8q-3 0-3-3Z"/>
+        <path d="M31 17a11 11 0 0 1 0 14" opacity=".65"/>
+        <path d="M37 11a20 20 0 0 1 0 26" opacity=".36"/>
+      </g>
+    </symbol>
+    <symbol id="disc" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="24" cy="24" r="17.5"/>
+        <circle cx="24" cy="24" r="5"/>
+        <path d="M13 22a11.2 11.2 0 0 1 9-9m13 13a11.2 11.2 0 0 1-9 9" opacity=".44"/>
+      </g>
+    </symbol>
+  </defs>
+  <use href="#wave" x="6" width="48" height="48"/>
+  <use href="#microphone" x="66" width="48" height="48"/>
+  <use href="#headphones" x="126" width="48" height="48"/>
+  <use href="#layers" x="186" width="48" height="48"/>
+  <use href="#trim" x="246" width="48" height="48"/>
+  <use href="#folder" x="306" width="48" height="48"/>
+  <use href="#speaker" x="366" width="48" height="48"/>
+  <use href="#disc" x="426" width="48" height="48"/>
+</svg>

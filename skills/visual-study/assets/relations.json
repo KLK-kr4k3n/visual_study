@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "b": {
+    "pad-x": 1.05, "pad-y": 0.65, "node-r": 0.52,
+    "inset": 0.68, "gap": 0.5, "link": 0.16, "run": 4.5,
+    "lift": 0.12, "falloff": 0.82, "glass-blur": 1.25,
+    "highlight-r": 0.21
+  },
+  "ratio": {
+    "label-leading": 1.35, "code-leading": 1.5, "code-share": 0.64,
+    "spill": 0.24, "pane-opacity": 0.82
+  }
+}

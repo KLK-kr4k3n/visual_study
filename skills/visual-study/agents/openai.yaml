@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Study · 视觉关系研究"
+  short_description: "用相对尺度编排框架图、代码与预览、图表、图标和静态界面展示"
+  default_prompt: "请用 $visual-study 编排这组技术图示，说明关键比例的依据，并检查缩放后是否仍能读清。"
